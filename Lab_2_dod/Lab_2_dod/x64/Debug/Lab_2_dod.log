@@ -1,0 +1,26 @@
+﻿  Assembling Lab2dod.asm...
+Lab2dod.asm(1): error A2008: syntax error : .
+Lab2dod.asm(2): error A2008: syntax error : .
+Lab2dod.asm(90): error A2070: invalid instruction operands
+Lab2dod.asm(99): error A2070: invalid instruction operands
+Lab2dod.asm(107): error A2070: invalid instruction operands
+Lab2dod.asm(108): error A2070: invalid instruction operands
+Lab2dod.asm(115): error A2070: invalid instruction operands
+Lab2dod.asm(119): error A2070: invalid instruction operands
+Lab2dod.asm(127): error A2070: invalid instruction operands
+Lab2dod.asm(132): error A2070: invalid instruction operands
+Lab2dod.asm(135): error A2070: invalid instruction operands
+Lab2dod.asm(160): error A2070: invalid instruction operands
+Lab2dod.asm(161): error A2070: invalid instruction operands
+Lab2dod.asm(168): error A2070: invalid instruction operands
+Lab2dod.asm(169): error A2070: invalid instruction operands
+Lab2dod.asm(172): error A2070: invalid instruction operands
+Lab2dod.asm(177): error A2070: invalid instruction operands
+Lab2dod.asm(178): error A2070: invalid instruction operands
+Lab2dod.asm(191): error A2070: invalid instruction operands
+Lab2dod.asm(192): error A2070: invalid instruction operands
+Lab2dod.asm(193): error A2070: invalid instruction operands
+Lab2dod.asm(194): error A2070: invalid instruction operands
+Lab2dod.asm(200): error A2008: syntax error : start
+Lab2dod.asm(200): error A2088: END directive required at end of file
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: The command "ml64.exe /c /nologo /Zi /Fo"x64\Debug\Lab2dod.obj" /W3 /errorReport:prompt  /TaLab2dod.asm" exited with code 1.
